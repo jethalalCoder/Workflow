@@ -123,6 +123,6 @@ jobs:
           username: ${{ secrets.NAUKRI_USERNAME_MAIN }}
           password: ${{ secrets.NAUKRI_PASSWORD_MAIN }}
           profile_id: ${{ secrets.NAUKRI_PROFILE_ID_MAIN }}
-          resume_path: ./resumes/PRATEEK_RESUME.pdf
+          resume_path: ./resumes/Prateek_Verma.docx
           profile_summary: ${{ steps.final_summary.outputs.summary }}
           resume_headline: ${{ steps.final_headline.outputs.headline }}
